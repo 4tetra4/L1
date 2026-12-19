@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    AutodeskProduct="AutoCAD"
+                    ProductType="Application"
+                    Name="TX Toolkit"
+                    AppVersion="2.1.0"
+                    Description="TRILUX TX Toolkit with LiveLink DALI planning, zoning, labelling, sensor coverage, Excel/.llp export, and wiring schematics for AutoCAD 2027."
+                    Author="TX Toolkit"
+                    Icon="./Contents/Resources/livelink.ico"
+                    ProductCode="{C4D8E120-9A55-4B73-8E01-202700000001}"
+                    UpgradeCode="{C4D8E120-9A55-4B73-8E01-202700000002}">
+  <CompanyDetails Name="TRILUX TX Toolkit" />
+  <RuntimeRequirements OS="Win64"
+                       Platform="AutoCAD|ACADE|ACADM|ADT|Civil|Civil3D|Map|MEP|Plant3D|PNID"
+                       SeriesMin="R26.0"
+                       SeriesMax="R26.0" />
+  <Components Description="TX Toolkit for AutoCAD 2027 (.NET 10, x64, full non-LT)">
+    <RuntimeRequirements OS="Win64"
+                         Platform="AutoCAD|ACADE|ACADM|ADT|Civil|Civil3D|Map|MEP|Plant3D|PNID"
+                         SeriesMin="R26.0"
+                         SeriesMax="R26.0"
+                         SupportPath="./Contents" />
+    <ComponentEntry AppName="TXToolkit"
+                    Version="2.0.0"
+                    AppType=".NET"
+                    ModuleName="./Contents/TXToolkit.dll"
+                    LoadOnAutoCADStartup="True">
+      <Commands GroupName="TXTOOLKIT">
+        <Command Local="TXLL_SETUP" Global="TXLL_SETUP" />
+        <Command Local="TXLL_REFS" Global="TXLL_REFS" />
+        <Command Local="TXLL_FLOORS" Global="TXLL_FLOORS" />
+        <Command Local="TXLL_ZONES" Global="TXLL_ZONES" />
+        <Command Local="TXLL_MANADDR" Global="TXLL_MANADDR" />
+        <Command Local="TXLL_MANADDR_PLACE" Global="TXLL_MANADDR_PLACE" />
+        <Command Local="TXLL_PB4" Global="TXLL_PB4" />
+        <Command Local="TXLL_SENSORCOV" Global="TXLL_SENSORCOV" />
+        <Command Local="TXLL_TOGGLECOV" Global="TXLL_TOGGLECOV" />
+        <Command Local="TXLL_LABEL" Global="TXLL_LABEL" />
+        <Command Local="TXLL_CONFIG" Global="TXLL_CONFIG" />
+        <Command Local="TXLL_EXCEL" Global="TXLL_EXCEL" />
+        <Command Local="TXLL_WIRING" Global="TXLL_WIRING" />
+        <Command Local="TXLL_LLP" Global="TXLL_LLP" />
+        <Command Local="TXLL_RIBBON" Global="TXLL_RIBBON" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+</ApplicationPackage>
